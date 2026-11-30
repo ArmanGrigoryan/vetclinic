@@ -1,0 +1,285 @@
+{
+  "skip": "Skip to content",
+  "nav": {
+    "language": "Language",
+    "admin": "Staff login",
+    "services": "Visits",
+    "team": "Vets",
+    "book": "Book now",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacy notice (placeholder)",
+    "demo": "De Linde is a portfolio demo. The clinic, prices and animals are fictional."
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "home": "Back to home"
+  },
+  "login": {
+    "title": "Staff login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "invalid": "Wrong email or password.",
+    "demoHint": "Demo accounts: owner@vetclinic.demo or staff@vetclinic.demo, password demo1234"
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Your name",
+    "email": "Email",
+    "topic": "Topic",
+    "body": "Your message",
+    "bodyHint": "At least 10 characters.",
+    "hp": "Leave this field empty",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "privacy": "We keep your name, email and message only to answer you.",
+    "thanksTitle": "Thank you!",
+    "thanks": "Your message is in. We reply within two working days.",
+    "lead": "Questions about a visit or your animal's care? Write to us and we answer within a day. For emergencies, call the clinic."
+  },
+  "conterr": {
+    "INVALID": "Please check the form: a name, a valid email, a topic and a message of at least 10 characters.",
+    "SPAM": "Your message looks like spam and was not sent.",
+    "TOO_MANY": "Too many messages from this email today.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "messages": "Messages",
+      "activity": "Activity",
+      "signOut": "Sign out",
+      "appts": "Appointments",
+      "team": "Vets and rooms",
+      "types": "Visit types",
+      "pets": "Vaccinations"
+    },
+    "forbidden": "You do not have access to this page.",
+    "done": "Saved.",
+    "save": "Save",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "open": "Open",
+    "empty": "Nothing here yet.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Mark handled",
+      "reopen": "Reopen"
+    },
+    "activity": {
+      "title": "Activity history"
+    },
+    "errors": {
+      "INVALID": "Please check the input.",
+      "NOT_FOUND": "That item does not exist.",
+      "DUPLICATE": "That already exists.",
+      "SPAM": "Rejected as spam.",
+      "TOO_MANY": "Too many requests.",
+      "BAD_STATE": "That is not possible in the current state.",
+      "FORBIDDEN": "You are not allowed to do that.",
+      "TOO_EARLY": "An appointment can only be marked completed or no-show after it has started.",
+      "HAS_BOOKINGS": "That would clash with confirmed appointments. Move or cancel them first."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "today": "Patients today",
+      "upcoming": "Upcoming appointments",
+      "emergencies": "Emergencies today",
+      "month": "Takings this month"
+    },
+    "ap": {
+      "title": "Appointments",
+      "day": "Day",
+      "show": "Show",
+      "none": "No appointments that day.",
+      "complete": "Completed",
+      "noShow": "No-show",
+      "cancel": "Cancel",
+      "with": "with {vet} in {room}"
+    },
+    "tm": {
+      "title": "Vets and rooms",
+      "vets": "Vets",
+      "rooms": "Rooms",
+      "addVet": "Add a vet",
+      "addRoom": "Add a room",
+      "name": "Name",
+      "species": "Species this vet treats",
+      "saveSpecies": "Save species",
+      "surgery": "Surgery room (for dental care and operations)",
+      "toggleSurgery": "Toggle surgery room",
+      "hide": "Hide",
+      "show": "Show",
+      "hours": "Working days",
+      "hint": "Use 24-hour times like 09:00. Leave the start empty for a day off. The break is optional.",
+      "start": "From",
+      "end": "To",
+      "breakFrom": "Break from",
+      "breakTo": "Break to",
+      "timeOff": "Time off",
+      "from": "From (date and time)",
+      "to": "To (date and time)",
+      "reason": "Reason (optional)",
+      "addOff": "Add time off",
+      "remove": "Remove"
+    },
+    "ty": {
+      "title": "Visit types",
+      "nameEn": "Name (English)",
+      "nameNl": "Name (Dutch)",
+      "nameFr": "Name (French)",
+      "minutes": "Minutes (steps of 5)",
+      "price": "Price in euro",
+      "needsSurgery": "Needs the surgery room",
+      "isVaccination": "Is a vaccination (30-day gap)",
+      "emergency": "Emergency visit (today only, may use the reserve)",
+      "new": "Add a visit type",
+      "hide": "Hide",
+      "show": "Show"
+    },
+    "pets": {
+      "title": "Vaccination recall",
+      "lead": "Animals whose vaccination is overdue or missing come first. A vaccination counts once the visit is marked completed.",
+      "name": "Animal",
+      "owner": "Owner",
+      "last": "Last vaccination",
+      "state": "Status",
+      "none": "No animals yet.",
+      "NONE": "Never vaccinated here",
+      "VALID": "Valid",
+      "DUE_SOON": "Due within 30 days",
+      "OVERDUE": "Overdue"
+    }
+  },
+  "meta": {
+    "homeTitle": "De Linde vet clinic in Ghent – book an appointment online",
+    "homeDesc": "Demo veterinary clinic: consultations, vaccinations, check-ups, dental care and same-day emergencies for dogs, cats, rabbits, birds and exotics. Book online.",
+    "servicesTitle": "Visits and prices – De Linde vet clinic",
+    "servicesDesc": "Consultations, vaccinations, check-ups, dental care and emergency visits with duration and price.",
+    "teamTitle": "Our vets – De Linde vet clinic",
+    "teamDesc": "Which vet treats which animals, and when they work.",
+    "bookTitle": "Book an appointment – De Linde vet clinic",
+    "bookDesc": "Choose the visit, your animal and a day, then pick a free time with a vet who treats your species."
+  },
+  "demoBanner": "Demo website – fictional clinic. Bookings are free in this demo and no email is sent. Not for real emergencies.",
+  "privacy": {
+    "title": "Privacy notice (placeholder)",
+    "p1": "This is a demo website. Replace this text with your real privacy notice before going live.",
+    "p2": "An appointment stores your name, email, optional phone number, your animal's name and species and the reason for the visit, so we can prepare and you can cancel through your private link.",
+    "p3": "When a vaccination visit is completed, its date is stored on your animal's record to plan the next one."
+  },
+  "species": {
+    "DOG": "Dog",
+    "CAT": "Cat",
+    "RABBIT": "Rabbit",
+    "BIRD": "Bird",
+    "EXOTIC": "Exotic pet"
+  },
+  "home": {
+    "kicker": "Ghent · all animals welcome",
+    "title": "Care for every pet, on time.",
+    "lead": "Book a consultation, vaccination, check-up or dental visit with a vet who treats your animal's species. Every day we keep room free for emergencies.",
+    "cta": "Book an appointment",
+    "servicesTitle": "Our visits",
+    "rulesTitle": "Good to know",
+    "rules": "Each visit needs a vet and a room together, and we clean for 10 minutes after each patient. Dental care needs the surgery room. Vaccinations are at least 30 days apart. Cancel online up to 12 hours before.",
+    "emergencyTitle": "Same-day emergencies",
+    "emergency": "Every vet keeps one hour a day free for emergencies. Regular appointments cannot use it, so an urgent visit can almost always be booked today."
+  },
+  "sv": {
+    "title": "Visits and prices",
+    "lead": "Prices include the visit itself; medicines and extra tests are charged separately.",
+    "duration": "Takes about",
+    "price": "Price",
+    "book": "Book",
+    "surgery": "Needs the surgery room",
+    "vaccination": "At least 30 days after the last vaccination",
+    "emergency": "Today only, no notice needed"
+  },
+  "tm": {
+    "title": "Our vets",
+    "lead": "Each vet treats certain species. We only offer you the vets who treat your animal.",
+    "treats": "Treats",
+    "hours": "Working days",
+    "off": "off"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} h {m} min",
+    "hOnly": "{h} h"
+  },
+  "bk": {
+    "title": "Book an appointment",
+    "lead": "Book at least an hour ahead and up to 30 days ahead. Cancel free up to 12 hours before. Emergency visits are for today only.",
+    "type": "Visit",
+    "species": "Animal",
+    "day": "Day",
+    "show": "Show free times",
+    "summary": "{time} · {price}",
+    "times": "Free times on {day}",
+    "noSlots": "No free times that day for this visit and animal. Try another day.",
+    "emergencyToday": "Emergency visits are only possible today. Pick today's date.",
+    "pickOne": "Pick a visit and an animal first.",
+    "details": "About you and your animal",
+    "petName": "Your animal's name",
+    "reason": "Reason for the visit (optional)",
+    "name": "Your name",
+    "email": "Email (for your private link)",
+    "phone": "Phone (optional)",
+    "hp": "Leave this field empty",
+    "submit": "Confirm appointment",
+    "submitting": "Booking…"
+  },
+  "bkerr": {
+    "INVALID": "Please check your animal's details, your name, email and phone.",
+    "SPAM": "This looks like spam, so it was not sent.",
+    "SLOT_TAKEN": "Sorry, that time was just taken. Pick another one.",
+    "CLOSED": "We are closed that day.",
+    "OUT_OF_WINDOW": "You can book from today up to 30 days ahead.",
+    "TOO_MANY": "You already have three upcoming appointments.",
+    "NOT_FOUND": "That visit is not available.",
+    "EMERGENCY_TODAY": "Emergency visits are only possible today.",
+    "VACC_TOO_SOON": "This animal was vaccinated, or has a vaccination booked, within 30 days of that day. Pick a later day.",
+    "generic": "Something went wrong. Please try again."
+  },
+  "bm": {
+    "title": "Your appointment",
+    "newNote": "Booked! Keep this page: the link is private and it is how you cancel.",
+    "status": {
+      "CONFIRMED": "Confirmed",
+      "COMPLETED": "Completed",
+      "CANCELLED": "Cancelled",
+      "NO_SHOW": "No-show"
+    },
+    "when": "When",
+    "pet": "Animal",
+    "vet": "Vet",
+    "room": "Room",
+    "visit": "Visit",
+    "duration": "Takes about",
+    "total": "Price",
+    "reason": "Reason",
+    "emergency": "Emergency visit",
+    "cancel": "Cancel this appointment",
+    "cancelled": "Appointment cancelled.",
+    "late": "Online cancelling closes 12 hours before. Please call the clinic.",
+    "lateEmergency": "Emergency visits cannot be cancelled online. Please call the clinic.",
+    "err": {
+      "LATE": "Too late to cancel online. Please call the clinic.",
+      "BAD_STATE": "This appointment can no longer be cancelled.",
+      "NOT_FOUND": "This link is not valid."
+    }
+  },
+  "day": {
+    "1": "Monday",
+    "2": "Tuesday",
+    "3": "Wednesday",
+    "4": "Thursday",
+    "5": "Friday",
+    "6": "Saturday",
+    "7": "Sunday"
+  }
+}

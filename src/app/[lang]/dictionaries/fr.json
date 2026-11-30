@@ -1,0 +1,285 @@
+{
+  "skip": "Aller au contenu",
+  "nav": {
+    "language": "Langue",
+    "admin": "Connexion équipe",
+    "services": "Consultations",
+    "team": "Vétérinaires",
+    "book": "Réserver",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Notice de confidentialité (espace réservé)",
+    "demo": "De Linde est une démo de portfolio. La clinique, les prix et les animaux sont fictifs."
+  },
+  "errors": {
+    "notFound": "Page introuvable",
+    "home": "Retour à l'accueil"
+  },
+  "login": {
+    "title": "Connexion équipe",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "invalid": "E-mail ou mot de passe incorrect.",
+    "demoHint": "Comptes démo : owner@vetclinic.demo ou staff@vetclinic.demo, mot de passe demo1234"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "topic": "Sujet",
+    "body": "Votre message",
+    "bodyHint": "Au moins 10 caractères.",
+    "hp": "Laissez ce champ vide",
+    "submit": "Envoyer le message",
+    "submitting": "Envoi…",
+    "privacy": "Nous gardons votre nom, e-mail et message uniquement pour vous répondre.",
+    "thanksTitle": "Merci !",
+    "thanks": "Votre message est bien reçu. Nous répondons sous deux jours ouvrables.",
+    "lead": "Questions sur une visite ou les soins de votre animal ? Écrivez-nous, nous répondons sous un jour. En cas d'urgence, appelez la clinique."
+  },
+  "conterr": {
+    "INVALID": "Vérifiez le formulaire : un nom, un e-mail valide, un sujet et un message d'au moins 10 caractères.",
+    "SPAM": "Votre message ressemble à du spam et n'a pas été envoyé.",
+    "TOO_MANY": "Trop de messages de cet e-mail aujourd'hui.",
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Tableau de bord",
+      "messages": "Messages",
+      "activity": "Activité",
+      "signOut": "Se déconnecter",
+      "appts": "Rendez-vous",
+      "team": "Vétérinaires et salles",
+      "types": "Types de visite",
+      "pets": "Vaccinations"
+    },
+    "forbidden": "Vous n'avez pas accès à cette page.",
+    "done": "Enregistré.",
+    "save": "Enregistrer",
+    "create": "Créer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "open": "Ouvrir",
+    "empty": "Rien ici pour le moment.",
+    "ms": {
+      "title": "Messages",
+      "markHandled": "Marquer traité",
+      "reopen": "Rouvrir"
+    },
+    "activity": {
+      "title": "Historique d'activité"
+    },
+    "errors": {
+      "INVALID": "Vérifiez la saisie.",
+      "NOT_FOUND": "Cet élément n'existe pas.",
+      "DUPLICATE": "Cela existe déjà.",
+      "SPAM": "Rejeté comme spam.",
+      "TOO_MANY": "Trop de demandes.",
+      "BAD_STATE": "Ce n'est pas possible dans l'état actuel.",
+      "FORBIDDEN": "Vous n'êtes pas autorisé à faire cela.",
+      "TOO_EARLY": "Un rendez-vous ne peut être terminé ou absent qu'après son début.",
+      "HAS_BOOKINGS": "Cela entre en conflit avec des rendez-vous confirmés. Déplacez-les ou annulez-les d'abord."
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "today": "Patients aujourd'hui",
+      "upcoming": "Rendez-vous à venir",
+      "emergencies": "Urgences aujourd'hui",
+      "month": "Recettes du mois"
+    },
+    "ap": {
+      "title": "Rendez-vous",
+      "day": "Jour",
+      "show": "Afficher",
+      "none": "Aucun rendez-vous ce jour-là.",
+      "complete": "Terminé",
+      "noShow": "Absent",
+      "cancel": "Annuler",
+      "with": "avec {vet} en {room}"
+    },
+    "tm": {
+      "title": "Vétérinaires et salles",
+      "vets": "Vétérinaires",
+      "rooms": "Salles",
+      "addVet": "Ajouter un vétérinaire",
+      "addRoom": "Ajouter une salle",
+      "name": "Nom",
+      "species": "Espèces que ce vétérinaire soigne",
+      "saveSpecies": "Enregistrer les espèces",
+      "surgery": "Salle de chirurgie (soins dentaires et opérations)",
+      "toggleSurgery": "Basculer salle de chirurgie",
+      "hide": "Masquer",
+      "show": "Afficher",
+      "hours": "Jours de travail",
+      "hint": "Utilisez l'heure sur 24 h, par ex. 09:00. Laissez le début vide pour un jour de congé. La pause est facultative.",
+      "start": "De",
+      "end": "À",
+      "breakFrom": "Pause de",
+      "breakTo": "Pause à",
+      "timeOff": "Congés",
+      "from": "De (date et heure)",
+      "to": "À (date et heure)",
+      "reason": "Motif (facultatif)",
+      "addOff": "Ajouter un congé",
+      "remove": "Supprimer"
+    },
+    "ty": {
+      "title": "Types de visite",
+      "nameEn": "Nom (anglais)",
+      "nameNl": "Nom (néerlandais)",
+      "nameFr": "Nom (français)",
+      "minutes": "Minutes (par 5)",
+      "price": "Prix en euros",
+      "needsSurgery": "Salle de chirurgie requise",
+      "isVaccination": "Est un vaccin (30 jours d'écart)",
+      "emergency": "Urgence (aujourd'hui, peut utiliser la réserve)",
+      "new": "Ajouter un type de visite",
+      "hide": "Masquer",
+      "show": "Afficher"
+    },
+    "pets": {
+      "title": "Rappel de vaccination",
+      "lead": "Les animaux dont le vaccin est expiré ou manquant sont en premier. Un vaccin compte une fois la visite marquée terminée.",
+      "name": "Animal",
+      "owner": "Propriétaire",
+      "last": "Dernier vaccin",
+      "state": "Statut",
+      "none": "Pas encore d'animaux.",
+      "NONE": "Jamais vacciné ici",
+      "VALID": "Valide",
+      "DUE_SOON": "À faire sous 30 jours",
+      "OVERDUE": "Expiré"
+    }
+  },
+  "meta": {
+    "homeTitle": "Clinique vétérinaire De Linde à Gand – prenez rendez-vous en ligne",
+    "homeDesc": "Clinique vétérinaire démo : consultations, vaccins, bilans, soins dentaires et urgences le jour même pour chiens, chats, lapins, oiseaux et NAC. Réservez en ligne.",
+    "servicesTitle": "Consultations et tarifs – Clinique De Linde",
+    "servicesDesc": "Consultations, vaccins, bilans, soins dentaires et urgences avec durée et prix.",
+    "teamTitle": "Nos vétérinaires – Clinique De Linde",
+    "teamDesc": "Quel vétérinaire soigne quels animaux, et quand ils travaillent.",
+    "bookTitle": "Prendre rendez-vous – Clinique De Linde",
+    "bookDesc": "Choisissez la consultation, votre animal et un jour, puis un créneau libre chez un vétérinaire qui soigne votre espèce."
+  },
+  "demoBanner": "Site démo – clinique fictive. Les réservations sont gratuites dans cette démo et aucun e-mail n'est envoyé. Pas pour de vraies urgences.",
+  "privacy": {
+    "title": "Notice de confidentialité (espace réservé)",
+    "p1": "Ceci est un site démo. Remplacez ce texte par votre vraie notice avant la mise en ligne.",
+    "p2": "Un rendez-vous conserve votre nom, e-mail, téléphone facultatif, le nom et l'espèce de votre animal et le motif de la visite, afin que nous puissions nous préparer et que vous puissiez annuler via votre lien privé.",
+    "p3": "Lorsqu'une visite de vaccination est terminée, sa date est conservée dans le dossier de votre animal pour planifier la suivante."
+  },
+  "species": {
+    "DOG": "Chien",
+    "CAT": "Chat",
+    "RABBIT": "Lapin",
+    "BIRD": "Oiseau",
+    "EXOTIC": "NAC (exotique)"
+  },
+  "home": {
+    "kicker": "Gand · tous les animaux sont les bienvenus",
+    "title": "Des soins pour chaque animal, à l'heure.",
+    "lead": "Réservez une consultation, un vaccin, un bilan ou une visite dentaire chez un vétérinaire qui soigne l'espèce de votre animal. Chaque jour, nous gardons de la place pour les urgences.",
+    "cta": "Prendre rendez-vous",
+    "servicesTitle": "Nos consultations",
+    "rulesTitle": "Bon à savoir",
+    "rules": "Chaque visite nécessite un vétérinaire et une salle, et nous nettoyons 10 minutes après chaque patient. Les soins dentaires demandent la salle de chirurgie. Les vaccins sont espacés d'au moins 30 jours. Annulez en ligne jusqu'à 12 heures avant.",
+    "emergencyTitle": "Urgences le jour même",
+    "emergency": "Chaque vétérinaire garde une heure par jour libre pour les urgences. Les rendez-vous ordinaires ne peuvent pas l'utiliser, donc une visite urgente peut presque toujours être réservée aujourd'hui."
+  },
+  "sv": {
+    "title": "Consultations et tarifs",
+    "lead": "Les prix comprennent la visite ; médicaments et examens supplémentaires sont facturés à part.",
+    "duration": "Dure environ",
+    "price": "Prix",
+    "book": "Réserver",
+    "surgery": "Salle de chirurgie requise",
+    "vaccination": "Au moins 30 jours après le dernier vaccin",
+    "emergency": "Aujourd'hui seulement, sans préavis"
+  },
+  "tm": {
+    "title": "Nos vétérinaires",
+    "lead": "Chaque vétérinaire soigne certaines espèces. Nous ne vous proposons que ceux qui soignent votre animal.",
+    "treats": "Soigne",
+    "hours": "Jours de travail",
+    "off": "congé"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} h {m} min",
+    "hOnly": "{h} h"
+  },
+  "bk": {
+    "title": "Prendre rendez-vous",
+    "lead": "Réservez au moins une heure à l'avance et jusqu'à 30 jours. Annulation gratuite jusqu'à 12 heures avant. Les urgences sont pour aujourd'hui uniquement.",
+    "type": "Consultation",
+    "species": "Animal",
+    "day": "Jour",
+    "show": "Voir les créneaux libres",
+    "summary": "{time} · {price}",
+    "times": "Créneaux libres le {day}",
+    "noSlots": "Aucun créneau libre ce jour-là pour cette visite et cet animal. Essayez un autre jour.",
+    "emergencyToday": "Les urgences ne sont possibles qu'aujourd'hui. Choisissez la date du jour.",
+    "pickOne": "Choisissez d'abord une consultation et un animal.",
+    "details": "À propos de vous et de votre animal",
+    "petName": "Nom de votre animal",
+    "reason": "Motif de la visite (facultatif)",
+    "name": "Votre nom",
+    "email": "E-mail (pour votre lien privé)",
+    "phone": "Téléphone (facultatif)",
+    "hp": "Laissez ce champ vide",
+    "submit": "Confirmer le rendez-vous",
+    "submitting": "Réservation…"
+  },
+  "bkerr": {
+    "INVALID": "Vérifiez les informations de votre animal, votre nom, e-mail et téléphone.",
+    "SPAM": "Cela ressemble à du spam, donc rien n'a été envoyé.",
+    "SLOT_TAKEN": "Désolé, ce créneau vient d'être pris. Choisissez-en un autre.",
+    "CLOSED": "Nous sommes fermés ce jour-là.",
+    "OUT_OF_WINDOW": "Vous pouvez réserver à partir d'aujourd'hui jusqu'à 30 jours.",
+    "TOO_MANY": "Vous avez déjà trois rendez-vous à venir.",
+    "NOT_FOUND": "Cette consultation n'est pas disponible.",
+    "EMERGENCY_TODAY": "Les urgences ne sont possibles qu'aujourd'hui.",
+    "VACC_TOO_SOON": "Cet animal a été vacciné, ou a un vaccin prévu, dans les 30 jours de ce jour. Choisissez un jour plus tard.",
+    "generic": "Une erreur est survenue. Réessayez."
+  },
+  "bm": {
+    "title": "Votre rendez-vous",
+    "newNote": "Réservé ! Gardez cette page : le lien est privé et sert à annuler.",
+    "status": {
+      "CONFIRMED": "Confirmé",
+      "COMPLETED": "Terminé",
+      "CANCELLED": "Annulé",
+      "NO_SHOW": "Absent"
+    },
+    "when": "Quand",
+    "pet": "Animal",
+    "vet": "Vétérinaire",
+    "room": "Salle",
+    "visit": "Consultation",
+    "duration": "Dure environ",
+    "total": "Prix",
+    "reason": "Motif",
+    "emergency": "Visite d'urgence",
+    "cancel": "Annuler ce rendez-vous",
+    "cancelled": "Rendez-vous annulé.",
+    "late": "L'annulation en ligne ferme 12 heures avant. Appelez la clinique.",
+    "lateEmergency": "Les urgences ne peuvent pas être annulées en ligne. Appelez la clinique.",
+    "err": {
+      "LATE": "Trop tard pour annuler en ligne. Appelez la clinique.",
+      "BAD_STATE": "Ce rendez-vous ne peut plus être annulé.",
+      "NOT_FOUND": "Ce lien n'est pas valide."
+    }
+  },
+  "day": {
+    "1": "Lundi",
+    "2": "Mardi",
+    "3": "Mercredi",
+    "4": "Jeudi",
+    "5": "Vendredi",
+    "6": "Samedi",
+    "7": "Dimanche"
+  }
+}

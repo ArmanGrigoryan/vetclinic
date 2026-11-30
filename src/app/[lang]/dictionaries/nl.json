@@ -1,0 +1,285 @@
+{
+  "skip": "Naar de inhoud",
+  "nav": {
+    "language": "Taal",
+    "admin": "Personeel",
+    "services": "Bezoeken",
+    "team": "Dierenartsen",
+    "book": "Nu boeken",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacyverklaring (plaatshouder)",
+    "demo": "De Linde is een portfolio-demo. De kliniek, prijzen en dieren zijn fictief."
+  },
+  "errors": {
+    "notFound": "Pagina niet gevonden",
+    "home": "Terug naar home"
+  },
+  "login": {
+    "title": "Personeel inloggen",
+    "email": "E-mail",
+    "password": "Wachtwoord",
+    "submit": "Aanmelden",
+    "invalid": "Verkeerd e-mailadres of wachtwoord.",
+    "demoHint": "Demo-accounts: owner@vetclinic.demo of staff@vetclinic.demo, wachtwoord demo1234"
+  },
+  "contact": {
+    "title": "Neem contact op",
+    "name": "Je naam",
+    "email": "E-mail",
+    "topic": "Onderwerp",
+    "body": "Je bericht",
+    "bodyHint": "Minstens 10 tekens.",
+    "hp": "Laat dit veld leeg",
+    "submit": "Bericht versturen",
+    "submitting": "Bezig met verzenden…",
+    "privacy": "We bewaren je naam, e-mail en bericht enkel om je te antwoorden.",
+    "thanksTitle": "Bedankt!",
+    "thanks": "Je bericht is binnen. We antwoorden binnen twee werkdagen.",
+    "lead": "Vragen over een bezoek of de zorg voor je dier? Schrijf ons en we antwoorden binnen een dag. Bel de kliniek bij spoed."
+  },
+  "conterr": {
+    "INVALID": "Controleer het formulier: een naam, een geldig e-mailadres, een onderwerp en een bericht van minstens 10 tekens.",
+    "SPAM": "Je bericht lijkt spam en werd niet verstuurd.",
+    "TOO_MANY": "Te veel berichten van dit e-mailadres vandaag.",
+    "generic": "Er ging iets mis. Probeer het opnieuw."
+  },
+  "admin": {
+    "nav": {
+      "dashboard": "Overzicht",
+      "messages": "Berichten",
+      "activity": "Activiteit",
+      "signOut": "Afmelden",
+      "appts": "Afspraken",
+      "team": "Dierenartsen en kamers",
+      "types": "Soorten bezoek",
+      "pets": "Vaccinaties"
+    },
+    "forbidden": "Je hebt geen toegang tot deze pagina.",
+    "done": "Opgeslagen.",
+    "save": "Opslaan",
+    "create": "Maken",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "open": "Openen",
+    "empty": "Hier staat nog niets.",
+    "ms": {
+      "title": "Berichten",
+      "markHandled": "Markeer afgehandeld",
+      "reopen": "Heropenen"
+    },
+    "activity": {
+      "title": "Activiteitengeschiedenis"
+    },
+    "errors": {
+      "INVALID": "Controleer de invoer.",
+      "NOT_FOUND": "Dat item bestaat niet.",
+      "DUPLICATE": "Dat bestaat al.",
+      "SPAM": "Afgewezen als spam.",
+      "TOO_MANY": "Te veel aanvragen.",
+      "BAD_STATE": "Dat is niet mogelijk in de huidige toestand.",
+      "FORBIDDEN": "Dat mag je niet doen.",
+      "TOO_EARLY": "Een afspraak kan pas afgewerkt of niet-verschenen zijn nadat ze begonnen is.",
+      "HAS_BOOKINGS": "Dat botst met bevestigde afspraken. Verplaats of annuleer die eerst."
+    },
+    "dashboard": {
+      "title": "Overzicht",
+      "today": "Patiënten vandaag",
+      "upcoming": "Komende afspraken",
+      "emergencies": "Spoed vandaag",
+      "month": "Opbrengst deze maand"
+    },
+    "ap": {
+      "title": "Afspraken",
+      "day": "Dag",
+      "show": "Toon",
+      "none": "Geen afspraken die dag.",
+      "complete": "Afgewerkt",
+      "noShow": "Niet verschenen",
+      "cancel": "Annuleren",
+      "with": "bij {vet} in {room}"
+    },
+    "tm": {
+      "title": "Dierenartsen en kamers",
+      "vets": "Dierenartsen",
+      "rooms": "Kamers",
+      "addVet": "Dierenarts toevoegen",
+      "addRoom": "Kamer toevoegen",
+      "name": "Naam",
+      "species": "Diersoorten die deze dierenarts behandelt",
+      "saveSpecies": "Diersoorten opslaan",
+      "surgery": "Operatiekamer (voor tandzorg en operaties)",
+      "toggleSurgery": "Operatiekamer omschakelen",
+      "hide": "Verbergen",
+      "show": "Tonen",
+      "hours": "Werkdagen",
+      "hint": "Gebruik 24-uurstijden zoals 09:00. Laat het begin leeg voor een vrije dag. De pauze is optioneel.",
+      "start": "Van",
+      "end": "Tot",
+      "breakFrom": "Pauze van",
+      "breakTo": "Pauze tot",
+      "timeOff": "Verlof",
+      "from": "Van (datum en uur)",
+      "to": "Tot (datum en uur)",
+      "reason": "Reden (optioneel)",
+      "addOff": "Verlof toevoegen",
+      "remove": "Verwijderen"
+    },
+    "ty": {
+      "title": "Soorten bezoek",
+      "nameEn": "Naam (Engels)",
+      "nameNl": "Naam (Nederlands)",
+      "nameFr": "Naam (Frans)",
+      "minutes": "Minuten (stappen van 5)",
+      "price": "Prijs in euro",
+      "needsSurgery": "Vraagt de operatiekamer",
+      "isVaccination": "Is een vaccinatie (30 dagen tussen)",
+      "emergency": "Spoedbezoek (enkel vandaag, mag de reserve gebruiken)",
+      "new": "Soort bezoek toevoegen",
+      "hide": "Verbergen",
+      "show": "Tonen"
+    },
+    "pets": {
+      "title": "Vaccinatieherinnering",
+      "lead": "Dieren met een verlopen of ontbrekende vaccinatie staan eerst. Een vaccinatie telt zodra het bezoek als afgewerkt is gemarkeerd.",
+      "name": "Dier",
+      "owner": "Eigenaar",
+      "last": "Laatste vaccinatie",
+      "state": "Status",
+      "none": "Nog geen dieren.",
+      "NONE": "Hier nooit gevaccineerd",
+      "VALID": "Geldig",
+      "DUE_SOON": "Binnen 30 dagen aan de beurt",
+      "OVERDUE": "Verlopen"
+    }
+  },
+  "meta": {
+    "homeTitle": "Dierenkliniek De Linde in Gent – boek online een afspraak",
+    "homeDesc": "Demo-dierenkliniek: raadplegingen, vaccinaties, check-ups, tandzorg en spoed dezelfde dag voor honden, katten, konijnen, vogels en exoten. Boek online.",
+    "servicesTitle": "Bezoeken en prijzen – Dierenkliniek De Linde",
+    "servicesDesc": "Raadplegingen, vaccinaties, check-ups, tandzorg en spoedbezoeken met duur en prijs.",
+    "teamTitle": "Onze dierenartsen – Dierenkliniek De Linde",
+    "teamDesc": "Welke dierenarts welke dieren behandelt en wanneer ze werken.",
+    "bookTitle": "Een afspraak boeken – Dierenkliniek De Linde",
+    "bookDesc": "Kies het bezoek, je dier en een dag en kies dan een vrij uur bij een dierenarts die jouw diersoort behandelt."
+  },
+  "demoBanner": "Demowebsite – fictieve kliniek. Boeken is gratis in deze demo en er wordt geen e-mail verstuurd. Niet voor echte noodgevallen.",
+  "privacy": {
+    "title": "Privacyverklaring (plaatshouder)",
+    "p1": "Dit is een demowebsite. Vervang deze tekst door je echte privacyverklaring voor je live gaat.",
+    "p2": "Een afspraak bewaart je naam, e-mail, optioneel telefoonnummer, de naam en diersoort van je dier en de reden van het bezoek, zodat wij ons kunnen voorbereiden en jij kunt annuleren via je privélink.",
+    "p3": "Wanneer een vaccinatiebezoek is afgewerkt, wordt de datum bewaard in het dossier van je dier om het volgende te plannen."
+  },
+  "species": {
+    "DOG": "Hond",
+    "CAT": "Kat",
+    "RABBIT": "Konijn",
+    "BIRD": "Vogel",
+    "EXOTIC": "Exoot"
+  },
+  "home": {
+    "kicker": "Gent · alle dieren welkom",
+    "title": "Zorg voor elk huisdier, op tijd.",
+    "lead": "Boek een raadpleging, vaccinatie, check-up of tandbezoek bij een dierenarts die de diersoort van je dier behandelt. Elke dag houden we plaats vrij voor spoed.",
+    "cta": "Boek een afspraak",
+    "servicesTitle": "Onze bezoeken",
+    "rulesTitle": "Goed om te weten",
+    "rules": "Elk bezoek heeft een dierenarts en een kamer samen nodig en we maken 10 minuten schoon na elke patiënt. Tandzorg heeft de operatiekamer nodig. Vaccinaties liggen minstens 30 dagen uit elkaar. Annuleer online tot 12 uur vooraf.",
+    "emergencyTitle": "Spoed dezelfde dag",
+    "emergency": "Elke dierenarts houdt een uur per dag vrij voor spoed. Gewone afspraken kunnen dat uur niet gebruiken, dus een dringend bezoek kan bijna altijd vandaag geboekt worden."
+  },
+  "sv": {
+    "title": "Bezoeken en prijzen",
+    "lead": "Prijzen zijn voor het bezoek zelf; medicatie en extra onderzoeken worden apart aangerekend.",
+    "duration": "Duurt ongeveer",
+    "price": "Prijs",
+    "book": "Boeken",
+    "surgery": "Vraagt de operatiekamer",
+    "vaccination": "Minstens 30 dagen na de vorige vaccinatie",
+    "emergency": "Enkel vandaag, geen voorafgaande melding nodig"
+  },
+  "tm": {
+    "title": "Onze dierenartsen",
+    "lead": "Elke dierenarts behandelt bepaalde diersoorten. We bieden je enkel de dierenartsen die jouw dier behandelen.",
+    "treats": "Behandelt",
+    "hours": "Werkdagen",
+    "off": "vrij"
+  },
+  "fmt": {
+    "min": "{n} min",
+    "h": "{h} u {m} min",
+    "hOnly": "{h} u"
+  },
+  "bk": {
+    "title": "Een afspraak boeken",
+    "lead": "Boek minstens een uur vooraf en tot 30 dagen vooruit. Gratis annuleren tot 12 uur vooraf. Spoedbezoeken zijn enkel voor vandaag.",
+    "type": "Bezoek",
+    "species": "Dier",
+    "day": "Dag",
+    "show": "Toon vrije uren",
+    "summary": "{time} · {price}",
+    "times": "Vrije uren op {day}",
+    "noSlots": "Geen vrije uren die dag voor dit bezoek en dier. Probeer een andere dag.",
+    "emergencyToday": "Spoedbezoeken zijn enkel vandaag mogelijk. Kies de datum van vandaag.",
+    "pickOne": "Kies eerst een bezoek en een dier.",
+    "details": "Over jou en je dier",
+    "petName": "Naam van je dier",
+    "reason": "Reden van het bezoek (optioneel)",
+    "name": "Jouw naam",
+    "email": "E-mail (voor je privélink)",
+    "phone": "Telefoon (optioneel)",
+    "hp": "Laat dit veld leeg",
+    "submit": "Afspraak bevestigen",
+    "submitting": "Boeken…"
+  },
+  "bkerr": {
+    "INVALID": "Controleer de gegevens van je dier, je naam, e-mail en telefoon.",
+    "SPAM": "Dit lijkt spam, dus het werd niet verstuurd.",
+    "SLOT_TAKEN": "Sorry, dat uur is net bezet. Kies een ander.",
+    "CLOSED": "We zijn gesloten die dag.",
+    "OUT_OF_WINDOW": "Je kunt boeken vanaf vandaag tot 30 dagen vooruit.",
+    "TOO_MANY": "Je hebt al drie komende afspraken.",
+    "NOT_FOUND": "Dat bezoek is niet beschikbaar.",
+    "EMERGENCY_TODAY": "Spoedbezoeken zijn enkel vandaag mogelijk.",
+    "VACC_TOO_SOON": "Dit dier werd gevaccineerd, of heeft een vaccinatie gepland, binnen 30 dagen van die dag. Kies een latere dag.",
+    "generic": "Er ging iets mis. Probeer opnieuw."
+  },
+  "bm": {
+    "title": "Je afspraak",
+    "newNote": "Geboekt! Bewaar deze pagina: de link is privé en zo annuleer je.",
+    "status": {
+      "CONFIRMED": "Bevestigd",
+      "COMPLETED": "Afgewerkt",
+      "CANCELLED": "Geannuleerd",
+      "NO_SHOW": "Niet verschenen"
+    },
+    "when": "Wanneer",
+    "pet": "Dier",
+    "vet": "Dierenarts",
+    "room": "Kamer",
+    "visit": "Bezoek",
+    "duration": "Duurt ongeveer",
+    "total": "Prijs",
+    "reason": "Reden",
+    "emergency": "Spoedbezoek",
+    "cancel": "Deze afspraak annuleren",
+    "cancelled": "Afspraak geannuleerd.",
+    "late": "Online annuleren sluit 12 uur vooraf. Bel de kliniek.",
+    "lateEmergency": "Spoedbezoeken kunnen niet online geannuleerd worden. Bel de kliniek.",
+    "err": {
+      "LATE": "Te laat om online te annuleren. Bel de kliniek.",
+      "BAD_STATE": "Deze afspraak kan niet meer geannuleerd worden.",
+      "NOT_FOUND": "Deze link is niet geldig."
+    }
+  },
+  "day": {
+    "1": "Maandag",
+    "2": "Dinsdag",
+    "3": "Woensdag",
+    "4": "Donderdag",
+    "5": "Vrijdag",
+    "6": "Zaterdag",
+    "7": "Zondag"
+  }
+}
